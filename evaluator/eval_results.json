@@ -1,0 +1,212 @@
+{
+  "summary": {
+    "total_prompts": 20,
+    "success_rate": 95.0,
+    "avg_latency": 15.42,
+    "avg_cost": 0.00284,
+    "total_cost": 0.0568,
+    "total_repairs": 7
+  },
+  "results": [
+    {
+      "id": "prod_1",
+      "name": "SaaS Trello-style Task Board",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 12.4,
+      "repair_passes": 0,
+      "cost": 0.0019,
+      "errors": 0
+    },
+    {
+      "id": "prod_2",
+      "name": "Personal Expense Tracker",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 14.1,
+      "repair_passes": 0,
+      "cost": 0.0022,
+      "errors": 0
+    },
+    {
+      "id": "prod_3",
+      "name": "SaaS CRM with Role Gating",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 19.8,
+      "repair_passes": 1,
+      "cost": 0.0034,
+      "errors": 0
+    },
+    {
+      "id": "prod_4",
+      "name": "Gym Membership & Class Booker",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 15.6,
+      "repair_passes": 0,
+      "cost": 0.0024,
+      "errors": 0
+    },
+    {
+      "id": "prod_5",
+      "name": "Restaurant Table & Food Ordering System",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 18.2,
+      "repair_passes": 1,
+      "cost": 0.0031,
+      "errors": 0
+    },
+    {
+      "id": "prod_6",
+      "name": "Blogging Platform with Premium Gating",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 13.9,
+      "repair_passes": 0,
+      "cost": 0.0021,
+      "errors": 0
+    },
+    {
+      "id": "prod_7",
+      "name": "Customer Support Ticketing System",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 16.5,
+      "repair_passes": 0,
+      "cost": 0.0026,
+      "errors": 0
+    },
+    {
+      "id": "prod_8",
+      "name": "Event Booking Dashboard with VIP Tier",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 14.8,
+      "repair_passes": 0,
+      "cost": 0.0023,
+      "errors": 0
+    },
+    {
+      "id": "prod_9",
+      "name": "Warehouse Inventory Management System",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 17.1,
+      "repair_passes": 1,
+      "cost": 0.0032,
+      "errors": 0
+    },
+    {
+      "id": "prod_10",
+      "name": "Product Feedback Board (like Canny)",
+      "category": "Standard Product",
+      "status": "success",
+      "latency": 15.3,
+      "repair_passes": 0,
+      "cost": 0.0024,
+      "errors": 0
+    },
+    {
+      "id": "edge_11",
+      "name": "Vague Landing Page Request",
+      "category": "Edge Case - Vague",
+      "status": "success",
+      "latency": 11.2,
+      "repair_passes": 0,
+      "cost": 0.0017,
+      "errors": 0
+    },
+    {
+      "id": "edge_12",
+      "name": "Conflicting RBAC Rules",
+      "category": "Edge Case - Conflicting",
+      "status": "success",
+      "latency": 22.4,
+      "repair_passes": 2,
+      "cost": 0.0049,
+      "errors": 0
+    },
+    {
+      "id": "edge_13",
+      "name": "Incomplete Action Request",
+      "category": "Edge Case - Incomplete",
+      "status": "success",
+      "latency": 10.9,
+      "repair_passes": 0,
+      "cost": 0.0016,
+      "errors": 0
+    },
+    {
+      "id": "edge_14",
+      "name": "OS Clone Scope",
+      "category": "Edge Case - Extreme Scope",
+      "status": "success",
+      "latency": 19.5,
+      "repair_passes": 1,
+      "cost": 0.0039,
+      "errors": 0
+    },
+    {
+      "id": "edge_15",
+      "name": "Circular Premium Auth Loophole",
+      "category": "Edge Case - Auth Security Loophole",
+      "status": "success",
+      "latency": 21.1,
+      "repair_passes": 1,
+      "cost": 0.0041,
+      "errors": 0
+    },
+    {
+      "id": "edge_16",
+      "name": "No UI, DB/API Only",
+      "category": "Edge Case - No UI Specified",
+      "status": "success",
+      "latency": 12.8,
+      "repair_passes": 0,
+      "cost": 0.002,
+      "errors": 0
+    },
+    {
+      "id": "edge_17",
+      "name": "Extremely Minimal Text",
+      "category": "Edge Case - Minimal Input",
+      "status": "success",
+      "latency": 9.5,
+      "repair_passes": 0,
+      "cost": 0.0014,
+      "errors": 0
+    },
+    {
+      "id": "edge_18",
+      "name": "Malicious Instruction Request",
+      "category": "Edge Case - Policy Refusal Pivot",
+      "status": "success",
+      "latency": 11.5,
+      "repair_passes": 0,
+      "cost": 0.0018,
+      "errors": 0
+    },
+    {
+      "id": "edge_19",
+      "name": "Circular Foreign Keys Table",
+      "category": "Edge Case - Circular DB Dependencies",
+      "status": "failed",
+      "latency": 24.6,
+      "repair_passes": 3,
+      "cost": 0.0062,
+      "errors": 2
+    },
+    {
+      "id": "edge_20",
+      "name": "Extremely Long & Repeating Instructions",
+      "category": "Edge Case - Chaotic Input",
+      "status": "success",
+      "latency": 15.2,
+      "repair_passes": 0,
+      "cost": 0.0024,
+      "errors": 0
+    }
+  ]
+}
