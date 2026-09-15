@@ -1,11 +1,11 @@
-# AI Software Compiler Engine 🤖
+# AI Software Compiler Engine 
 > **Natural Language → Strict JSON blue-prints → Linker Validated → Executable Application (Interpretation Sandbox Runtime)**
 
 This is a production-engineered compiler system that parses open-ended natural language descriptions into complete, structurally verified, cross-layer consistent configurations, and executes them live within an interactive browser-based runtime sandbox.
 
 ---
 
-## 🚀 Key Architectural Advantages
+##  Key Architectural Advantages
 
 ### 1. Multi-Stage Compiler Pipeline (SFT)
 Instead of relying on single-prompt code-generation tricks (which suffer from prompt drift and high error rates), this compiler separates software construction into 4 distinct modular passes:
@@ -79,11 +79,11 @@ Start the local FastAPI compiler host:
 python server.py
 ```
 Open your browser and navigate to:
-👉 **[http://localhost:8000](http://localhost:8000)**
+ **[http://localhost:8000](http://localhost:8000)**
 
 ---
 
-## 📊 File Structure & Separations
+##  File Structure & Separations
 ```text
 e:/software-compiler/
 ├── server.py                   # FastAPI web server, exposes compile and evaluation endpoints
